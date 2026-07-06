@@ -1,0 +1,17 @@
+# Top 50 Excel Formulas for Finance
+
+1. =SUM()
+2. =AVERAGE()
+3. =VLOOKUP()
+4. =INDEX(MATCH())
+5. =IF()
+6. =SUMIF()
+7. =COUNTIF()
+8. =PMT()
+9. =FV()
+10. =NPV()
+11. =IRR()
+12. =XIRR()
+13. =CONCATENATE()
+14. =TEXT()
+15. =IFERROR()
